@@ -11,6 +11,14 @@ A command-line interface for controlling KakaoTalk through an Android device run
 
 </div>
 
+## Built with ♡ by [BoxxCat](https://www.boxx.cat)
+
+iriscli is an open-source project sponsored by **[BoxxCat](https://www.boxx.cat)** — a multi-platform AI chatbot for smarter chatrooms.
+
+Summaries, YouTube breakdowns, moderation tools, mentions management, and community analysis — without storing your data on a server.
+
+[Get started for FREE →](https://www.boxx.cat)
+
 ---
 
 ## Features
